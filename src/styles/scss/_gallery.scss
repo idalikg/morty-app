@@ -1,0 +1,39 @@
+.listInfo {
+    display: grid;
+    grid-template-columns: repeat(4, 24%);
+    row-gap: 25px;
+    list-style: none;
+    justify-content: space-between;
+
+    .card {
+        background: #FFF;
+        padding: 5px;
+        border-radius: 15px;
+
+        &-image {
+            border-radius: 10px;
+            overflow: hidden;
+
+            .img {
+                display: block;
+                width: 100%;
+                cursor: pointer;
+            }
+        }
+
+        &-info {
+            display: grid;
+            grid-template-columns: repeat(1, 75% 25%);
+
+            .name {
+                font-size: .75rem;
+                color: #181a1b;
+                text-align: left;
+            }
+
+            .icon {
+                cursor: pointer;
+            }
+        }
+    }
+}
